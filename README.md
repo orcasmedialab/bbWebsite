@@ -4,6 +4,7 @@ A lightweight static landing page built for quick deployment to GitHub Pages or 
 
 ## Structure
 - `index.html`
+- `contact.html` (contact page, see "Contact page")
 - `assets/css/styles.css`
 - `assets/js/script.js` (menu, audio, signup form, mobile buy bar)
 - `assets/js/motion.js` (animation layer, see below)
@@ -44,6 +45,11 @@ An inline script in `<head>` adds `motion-ok` to `<html>` only when JS runs and 
 
 ## Waitlist / newsletter form
 Submissions go to Formspree (form `mnjoanog`) via `fetch` in `script.js`. View and export them in the Formspree dashboard.
+
+## Contact page
+`contact.html`, linked from the footer on both pages. No form: it shows inquiries@bussybotanicals.com with an
+"Slide into our inbox" button (`mailto:` link) that opens the visitor's own mail app. Order,
+delivery and return questions are pointed at Amazon's Your Orders, since every bottle ships through Amazon.
 
 ## Coupon popup
 Disabled via `ENABLE_COUPON_CAMPAIGN` in `script.js`. The markup is kept so it can be reused with a real promo code.
