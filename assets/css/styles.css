@@ -813,6 +813,72 @@ p { margin: 0 0 1rem; color: var(--muted); }
 
 .mobile-buy { display: none; }
 
+/* ---------- Contact page ---------- */
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  gap: clamp(48px, 7vw, 112px);
+  align-items: start;
+}
+.contact-title {
+  font-size: clamp(3rem, 5.6vw, 5.2rem);
+  margin-bottom: 1.4rem;
+}
+.contact-title em { font-style: italic; color: var(--cream); }
+.contact-lead {
+  max-width: 46ch;
+  font-size: 1.08rem;
+  line-height: 1.7;
+}
+.contact-notes {
+  list-style: none;
+  margin: 48px 0 0;
+  padding: 0;
+  border-top: 1px solid var(--line);
+}
+.contact-notes li {
+  padding: 22px 0;
+  border-bottom: 1px solid var(--line);
+}
+.contact-notes h2 {
+  max-width: none;
+  margin: 0 0 0.4rem;
+  font-size: 1.2rem;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  color: var(--text);
+}
+.contact-notes p { margin: 0; font-size: 0.95rem; max-width: 52ch; }
+.contact-notes strong { font-weight: 500; color: var(--cream); }
+
+.contact-card {
+  display: grid;
+  justify-items: start;
+  gap: 20px;
+  padding: clamp(28px, 4vw, 48px);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--panel);
+}
+.contact-card .label { margin: 0; }
+.contact-email {
+  max-width: 100%;
+  font-family: var(--serif);
+  font-weight: 300;
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--cream);
+  overflow-wrap: anywhere;
+  border-bottom: 1px solid var(--line-strong);
+  padding-bottom: 4px;
+  transition: border-color 0.3s ease;
+}
+.contact-email:hover { border-color: var(--cream); }
+.contact-card__text { margin: 0; max-width: 44ch; }
+.contact-card .form-note { margin: 0; }
+
 /* ---------- Coupon (currently disabled) ---------- */
 
 .coupon-overlay {
@@ -954,6 +1020,7 @@ body.coupon-locked { overflow: hidden; }
   .product-grid,
   .split,
   .faq-layout,
+  .contact-layout,
   .footer-top {
     grid-template-columns: 1fr;
   }
@@ -991,6 +1058,7 @@ body.coupon-locked { overflow: hidden; }
 
   .faq-answer p { padding-right: 0; }
   .signup-row { flex-direction: column; }
+  .contact-card .button { width: 100%; }
   .footer-nav { grid-template-columns: 1fr 1fr; }
   .footer-bottom { flex-direction: column; align-items: flex-start; }
 
